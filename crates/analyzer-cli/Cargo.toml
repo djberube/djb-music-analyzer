@@ -1,0 +1,27 @@
+[package]
+name = "analyzer-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "djb-music-analyzer"
+path = "src/main.rs"
+
+[dependencies]
+analyzer-core.workspace = true
+# All plugin crates must be listed so inventory::submit! symbols are linked:
+plugin-beats-spectral-flux.workspace = true
+plugin-beats-energy.workspace = true
+plugin-beats-autocorr.workspace = true
+plugin-beats-fft-flux.workspace = true
+plugin-beats-wavelet.workspace = true
+plugin-beats-combined.workspace = true
+plugin-bpm-autocorr.workspace = true
+plugin-key-krumhansl.workspace = true
+plugin-key-template.workspace = true
+plugin-pitch-yin.workspace = true
+clap.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+anyhow.workspace = true

@@ -1,0 +1,51 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/analyzer-core",
+    "crates/dsp-utils",
+    "crates/plugin-beats-spectral-flux",
+    "crates/plugin-beats-energy",
+    "crates/plugin-beats-autocorr",
+    "crates/plugin-beats-fft-flux",
+    "crates/plugin-beats-wavelet",
+    "crates/plugin-beats-combined",
+    "crates/plugin-bpm-autocorr",
+    "crates/plugin-key-krumhansl",
+    "crates/plugin-key-template",
+    "crates/plugin-pitch-yin",
+    "crates/analyzer-cli",
+]
+
+[workspace.dependencies]
+analyzer-core                = { path = "crates/analyzer-core" }
+dsp-utils                    = { path = "crates/dsp-utils" }
+plugin-beats-spectral-flux   = { path = "crates/plugin-beats-spectral-flux" }
+plugin-beats-energy          = { path = "crates/plugin-beats-energy" }
+plugin-beats-autocorr        = { path = "crates/plugin-beats-autocorr" }
+plugin-beats-fft-flux        = { path = "crates/plugin-beats-fft-flux" }
+plugin-beats-wavelet         = { path = "crates/plugin-beats-wavelet" }
+plugin-beats-combined        = { path = "crates/plugin-beats-combined" }
+plugin-bpm-autocorr          = { path = "crates/plugin-bpm-autocorr" }
+plugin-key-krumhansl         = { path = "crates/plugin-key-krumhansl" }
+plugin-key-template          = { path = "crates/plugin-key-template" }
+plugin-pitch-yin             = { path = "crates/plugin-pitch-yin" }
+inventory     = "0.3"
+rustfft       = "6"
+serde         = { version = "1", features = ["derive"] }
+serde_json    = "1"
+clap          = { version = "4", features = ["derive"] }
+hound         = "3"
+anyhow        = "1"
+thiserror     = "1"
+symphonia-core   = "0.5"
+symphonia-bundle-mp3 = "0.5"
+symphonia-bundle-ogg = "0.5"
+symphonia-codec-aac  = "0.5"
+symphonia-format-wav = "0.5"
+symphonia-format-ogg = "0.5"
+symphonia-codec-flac = "0.5"
+
+[workspace.package]
+version = "0.1.0"
+edition = "2021"
+license = "MIT"

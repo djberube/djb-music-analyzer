@@ -1,0 +1,13 @@
+[package]
+name = "plugin-beats-combined"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+analyzer-core.workspace = true
+inventory.workspace = true
+plugin-beats-spectral-flux.workspace = true
+plugin-beats-autocorr.workspace = true
+plugin-beats-fft-flux.workspace = true
+plugin-beats-wavelet.workspace = true

@@ -1,0 +1,9 @@
+[package]
+name = "plugin-bpm-autocorr"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+analyzer-core.workspace = true
+inventory.workspace = true
