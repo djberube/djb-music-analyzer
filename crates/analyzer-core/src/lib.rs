@@ -17,12 +17,16 @@ use std::path::Path;
 
 use dsp_utils::{AgcState, ChromagramSmoother, FftEngine};
 
-const KICK_BAND_LO: usize = 5;
-const KICK_BAND_HI: usize = 20;
-const SUB_BASS_BAND_LO: usize = 20;
-const SUB_BASS_BAND_HI: usize = 39;
-const HIHAT_BAND_LO: usize = 101;
-const HIHAT_BAND_HI: usize = 120;
+// Band indices in the 107-band MIDI layout (A0=0 … G9=106).
+// Kick: A0 (MIDI 21, idx 0) – B1 (MIDI 35, idx 14)  ~27–62 Hz
+// Sub-bass: B1 (MIDI 35, idx 14) – G3 (MIDI 55, idx 34)  ~62–196 Hz
+// Hi-hat: D#8 (MIDI 111, idx 90) – G9 (MIDI 127, idx 106)  ~4978–12544 Hz
+const KICK_BAND_LO: usize = 0;
+const KICK_BAND_HI: usize = 15;
+const SUB_BASS_BAND_LO: usize = 14;
+const SUB_BASS_BAND_HI: usize = 35;
+const HIHAT_BAND_LO: usize = 90;
+const HIHAT_BAND_HI: usize = 107;
 
 /// High-level orchestrator. Holds configuration and a plugin registry.
 ///

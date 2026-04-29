@@ -37,7 +37,7 @@ impl Default for AnalyzerConfig {
             sample_rate: 44100,
             short_buf_size: None,
             long_buf_size: 262144,
-            num_bands: 128,
+            num_bands: 107,
             enabled_analyzers: vec![],
             target_frame_ms: 46.4,
             yin_threshold: 0.1,
